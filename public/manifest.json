@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "BetterMe · Evergreen",
+  "version": "2.0.0",
+  "minimum_chrome_version": "130",
+  "description": "A private space for emotional reflection, at your own pace.",
+  "permissions": ["storage", "alarms"],
+  "optional_permissions": ["notifications"],
+  "background": {"service_worker": "worker.js", "type": "module"},
+  "action": {"default_title": "BetterMe", "default_popup": "popup.html", "default_icon": "bloom.png"},
+  "icons": {"128": "bloom.png"}
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.zip
+.DS_Store
+
+# Local-only settings, exports, and evaluation workspace
+.env
+.env.*
+!.env.example
+.impeccable/
+*.pem
+*.key
+chrome-profile/
+browser-profile/
+test-results/
+playwright-report/
