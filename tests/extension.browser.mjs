@@ -87,6 +87,12 @@ try {
   assert.equal(await popup.getByRole('radio', { checked: true }).count(), 0)
 
   assert.equal(await popup.locator('.reflection-actions').evaluate(row => getComputedStyle(row).borderTopWidth), '0px')
+  for (const page of [popup, dashboard]) {
+    const bloomTops = await page.locator('.moods .choice .bloom').evaluateAll(flowers =>
+      flowers.map(flower => flower.getBoundingClientRect().top))
+    assert.equal(bloomTops.length, 5)
+    assert.ok(Math.max(...bloomTops) - Math.min(...bloomTops) < 1, 'All five flowers share a horizontal line')
+  }
   const pleasantRow = () => popup.locator('.choice').evaluateAll(choices =>
     choices.slice(-2).map(choice => choice.getBoundingClientRect().top))
   for (const mood of ['Very unpleasant', 'Somewhat unpleasant', 'Neutral', 'Somewhat pleasant', 'Very pleasant']) {

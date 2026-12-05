@@ -233,7 +233,7 @@ nav a[aria-current] { color: var(--ink); background: #dde5d8; font-weight: 650; 
 .reflection { padding: 1rem 0; }
 .reflection .moods { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); }
 .reflection .choice { display: block; min-width: 0; }
-.reflection .choice > span { width: 100%; height: 100%; flex-direction: column; justify-content: center; text-align: center; border-radius: .45rem; padding: .4rem .15rem; }
+.reflection .choice > span { width: 100%; height: 100%; flex-direction: column; justify-content: flex-start; text-align: center; border-radius: .45rem; padding: .4rem .15rem; }
 .reflection-actions { align-items: center; }
 .text-button { background: transparent; border-color: transparent; text-decoration: underline; text-underline-offset: .18em; }
 .optional { border-top: 1px solid var(--line); }
