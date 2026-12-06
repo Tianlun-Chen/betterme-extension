@@ -58,3 +58,7 @@ Vite’s development page shows synthetic examples when extension storage is una
 Team Evergreen · INFO 464 · University of Washington · Autumn 2026
 
 [Contributors](CONTRIBUTORS.md) · [Changelog](CHANGELOG.md) · [Design decisions](DESIGN_DECISIONS.md) · [Release notes](docs/release-v2.0.0.md) · [Release verification](docs/release-qa.md)
+
+## Chrome Web Store preparation
+
+The [submission checklist](docs/chrome-web-store/submission.md) includes the [listing copy](docs/chrome-web-store/listing.md), [Privacy Practices draft](docs/chrome-web-store/privacy-practices.md), and store artwork. See the [public privacy notice](https://tianlun-chen.github.io/betterme-extension/privacy/).

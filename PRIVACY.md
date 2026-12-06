@@ -25,3 +25,13 @@ You can delete individual records or all saved reflections after confirmation. B
 Chrome's `storage` permission supports the local records and preferences. Chrome's `alarms` permission supports reminder scheduling. Notification permission is optional and requested only on explicit opt-in. Reminders are off initially. Notification text is generic and contains no reflection details. Chrome and operating-system settings affect actual delivery.
 
 The extension is distributed for manual installation. This notice does not represent a Chrome Web Store review or approval.
+
+## Retention, demo data, and contact
+
+Saved records remain in the profile until you delete them, clear extension data, or remove the extension. BetterMe does not set an automatic expiration time. Removing local data cannot change copies you already exported.
+
+Explore demo data uses fictional examples held separately from personal records. Demo check-ins do not save personal records, and a printable demo summary is labeled as such.
+
+The extension does not send user data to a third-party service. If you voluntarily use the public support forum, what you post is handled by GitHub and can be publicly visible. For privacy questions, contact Team Evergreen through [BetterMe GitHub Issues](https://github.com/Tianlun-Chen/betterme-extension/issues/new). Please describe the issue without sharing a private reflection, export, or identifying detail.
+
+BetterMe uses reflection data only to provide the features described here. Its use of user data follows the [Chrome Web Store User Data Policy and Limited Use requirements](https://developer.chrome.com/docs/webstore/program-policies/limited-use).
